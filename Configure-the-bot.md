@@ -1,5 +1,3 @@
-# Configure the bot
-
 ## create your bot
 you can follow a great tutorial people at [discordjs.guide](https://discordjs.guide/preparations/setting-up-a-bot-application.html) has made
 ## Set up the code
